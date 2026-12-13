@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.kay/
+.north/
+package/
+npm.tgz
+*.zip
+check*.jpg
+

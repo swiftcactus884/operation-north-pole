@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Operation North Pole • Dusty Shed</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <canvas id="world"></canvas>
+    <main id="terminal">
+      <header>
+        <b>❄ NORTH POLE OS</b>
+        <div id="parts" role="group" aria-label="Puzzle part">
+          <button id="part1" aria-pressed="true">Part 1</button
+          ><button id="part2" aria-pressed="false">Part 2</button>
+        </div>
+      </header>
+      <section id="banner">
+        <canvas width="320" height="56" id="art"></canvas>
+        <div>ADVENT OF CODE　/　2026</div>
+        <h1>Dusty Shed</h1>
+        <strong id="objective">DAY 01 · THREE MOST COMMON</strong>
+      </section>
+      <div id="entry">
+        <label for="ids">CONTAINER IDS <span id="count">0 RECORDS</span></label>
+        <textarea
+          id="ids"
+          spellcheck="false"
+          placeholder="Paste puzzle input here, one ID per line…"
+        ></textarea>
+        <div id="error" role="alert"></div>
+        <nav>
+          <button id="sample">Load example</button
+          ><button id="solve" class="gold">★　Save Christmas</button>
+        </nav>
+      </div>
+      <div id="result" hidden>
+        <label>CHRISTMAS SAVED <span id="stats"></span></label>
+        <nav>
+          <output id="answer"></output
+          ><button id="copy" class="gold">Copy answer</button>
+        </nav>
+        <div id="bars"></div>
+        <nav>
+          <button id="replay">↻ Replay</button
+          ><button id="again">Solve another</button>
+        </nav>
+      </div>
+      <button id="leave">Abandon responsibilities　→</button>
+    </main>
+    <button id="settings" title="Settings and achievements">⚙</button>
+    <div id="film" hidden>
+      <small>DEPARTMENT OF EXCESSIVE ENGINEERING</small>
+      <h2 id="caption"></h2>
+      <button id="skip">Skip　›</button>
+    </div>
+    <section id="ending" hidden>
+      <h2 id="verdict"></h2>
+      <div id="endActions" hidden>
+        <article id="letter">
+          <div class="department">❄　NORTH POLE HUMAN RESOURCES</div>
+          <h3>Employee performance review</h3>
+          <dl id="finalScore"></dl>
+          <div id="finding"></div>
+          <div id="stamp">Employment terminated</div>
+          <p id="memo"></p>
+        </article>
+        <nav>
+          <button id="retry" class="gold">Play again</button
+          ><button id="deskReturn">Back to desk</button>
+        </nav>
+      </div>
+    </section>
+    <div id="hud" hidden>
+      <div id="speech" hidden></div>
+      <aside>
+        <b id="rank"></b>
+        <div id="life"></div>
+        <div id="drops"></div>
+        <div id="score"></div>
+        <div id="time"></div>
+      </aside>
+      <canvas id="mini" width="164" height="164"></canvas>
+      <div id="aim">+</div>
+      <footer>
+        WASD Move　 Shift Sprint　 Space Jump　 Mouse Aim　 LMB Throw　 E
+        Interact　 M Map　 R Desk　 Esc Menu
+      </footer>
+    </div>
+    <dialog id="menu">
+      <button id="close">×</button>
+      <h2>Northport</h2>
+      <div id="travel">
+        <section id="blocked" hidden>
+          <b>Mouse capture unavailable</b>
+          <p>
+            Press Resume to retry. If this browser blocks capture, open the game
+            directly in Edge, Chrome or Firefox for unrestricted aiming.
+          </p>
+          <input id="gameurl" readonly aria-label="Game URL" />
+          <button id="copyurl">Copy link</button>
+          <button id="limited">Play with limited aiming</button>
+        </section>
+        <canvas width="430" height="210" id="map"></canvas>
+        <nav id="places"></nav>
+        <button id="resume">Resume game</button>
+        <button id="photo">Photo mode · P to exit</button>
+      </div>
+      <p>
+        Effects <input type="range" id="fx" value="45" />　Music
+        <input type="range" id="music" value="0" /><button id="mute">
+          Mute
+        </button>
+      </p>
+      <b id="best"></b>
+      <div id="awards"></div>
+    </dialog>
+    <div id="toast" hidden></div>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
